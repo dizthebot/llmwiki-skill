@@ -5,14 +5,8 @@ updated: YYYY-MM-DD
 
 # Paper Title
 
-## Summary
+Verdict: keep / edge / skip, one line with the reason.
 
-What was done and why it matters. Cite TeX sections, PDF pages, or repo files.
+Read: sections/pages/version/commit actually read; what was not read or run.
 
-## Evidence and Limits
-
-Separate paper claims, code observations, and local reproduction. Record evidence version, repo commit, and what was not done.
-
-## Open Questions
-
-Unresolved points and how this connects to the rest of the wiki.
+Evidence: one citable result with its source location, claims vs observation separated in one line.
