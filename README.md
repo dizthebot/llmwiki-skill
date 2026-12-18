@@ -1,5 +1,7 @@
 # llmwiki-skill
 
+> **Moved:** `llmwiki-query` and `llmwiki-collect` are now maintained in [zedong-peng/zedong-skill](https://github.com/zedong-peng/zedong-skill) alongside the rest of my agent skills. Clone `zedong-skill` and run `./install.sh` for the latest version.
+
 Two Agent Skills for a personal Markdown wiki: read-only querying (`llmwiki-query`) and paper/reference collection plus archive validation (`llmwiki-collect`).
 
 This repository contains instructions, templates, and search scripts only; no wiki content, papers, or credentials.
